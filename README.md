@@ -6,7 +6,7 @@ Practical hands-on exercises in pandas and NumPy, working through real-world tab
 
 ## Overview
 
-This repository contains structured practice notebooks focused on data loading, cleaning, transformation, and summarisation using pandas — a foundational step before moving into machine learning modelling.
+This repository contains structured practice notebooks focused on data loading, cleaning, transformation, and summarisation using pandas, a foundational step before moving into machine learning modelling.
 
 ---
 
@@ -14,7 +14,7 @@ This repository contains structured practice notebooks focused on data loading, 
 
 | File | Description |
 |------|-------------|
-| `Day18pandasOne.ipynb` | Pandas fundamentals — data loading, indexing, aggregation, and summary statistics on student assessment data |
+| `Day18pandasOne.ipynb` | Pandas fundamentals, data loading, indexing, aggregation, and summary statistics on student assessment data |
 
 ---
 
@@ -48,4 +48,4 @@ jupyter notebook Day18pandasOne.ipynb
 
 ## Author
 
-**Momah Moses** — Geospatial AI Engineer & Data Scientist | [GitHub](https://github.com/Momahmoses)
+**Momah Moses**, Geospatial AI Engineer & Data Scientist | [GitHub](https://github.com/Momahmoses)
